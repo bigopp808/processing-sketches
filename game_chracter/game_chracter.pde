@@ -16,16 +16,14 @@ fill(0);
 rect(147,280,50,100);//left leg
 rect(200,280,50,100);//right leg
 //arms
+fill(255);
+rect(260,150,25,150);
+rect(115,150,25,150);
+//head
 fill(0);
-import java.awt.Graphics;
-import javax.swing.JPanel;
-
-public class ArcPanel extends JPanel{
-    @Override
-    protected void paintComponent(Graphics g) {
-        super.paintComponent(g);
-        
-        // Parameters: x, y, width, height, startAngle, arcAngle
-        g.drawArc(50, 50, 200, 100, 0, 180); 
-    }
-}
+rect(158,75,80,50);
+//eyes
+fill(155);
+rect(175,95,10,10);//left eye
+rect(210,95,10,10);//right eye
+save("game_chracter.png");
