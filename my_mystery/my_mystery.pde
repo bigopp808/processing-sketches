@@ -1,0 +1,10 @@
+//my_mystery
+size(200,200);
+background(18,90,14);
+fill(255);
+ellipse(100,50,100,100);
+ellipse(100,140,100,100);
+noStroke();
+fill(18,90,14);
+ellipse(50,60,80,80);
+ellipse(120,140,80,80);
