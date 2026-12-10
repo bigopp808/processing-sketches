@@ -1,9 +1,10 @@
 // moving_ghost.pde
 // A ghost that moves, drawn with variables
-// By: Christina B.
+// By: Christina B. finished finally 
 
 
 // Ghost
+//dada dictionary
 int ghostX = 50; // the center of the ghost dome 
 int ghostY = 150;
 int speed = 10;   // pixels per frame
