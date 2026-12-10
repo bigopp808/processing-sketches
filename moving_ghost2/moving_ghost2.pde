@@ -1,6 +1,6 @@
 // moving_ghost.pde
 // A ghost that moves, drawn with variables
-// By: Christina Brown
+// By: Christina B.
 
 
 // Ghost
